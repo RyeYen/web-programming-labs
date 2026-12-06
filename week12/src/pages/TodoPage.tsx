@@ -2,9 +2,9 @@ import { useEffect, useState } from 'react';
 import type { Todo, TodoFilter } from '../todo';
 import { addTodo, deleteTodo, filterTodos, toggleTodo, countActive, isTodoFilter } from '../todo';
 import { loadTodos, saveTodos } from '../storage';
-import TodoForm from './TodoForm';
-import TodoList from './TodoList';
-import ThemeToggle from './ThemeToggle';
+import TodoForm from '../components/TodoForm';
+import TodoList from '../components/TodoList';
+import ThemeToggle from '../components/ThemeToggle';
 
 const FILTERS: readonly { value: TodoFilter; label: string }[] = [
   { value: 'all', label: '全部' },
@@ -12,7 +12,7 @@ const FILTERS: readonly { value: TodoFilter; label: string }[] = [
   { value: 'done', label: '已完成' },
 ];
 
-export default function TodoApp() {
+export default function TodoPage() {
   // ① 惰性初始化：只在首次挂载读一次 localStorage（loadTodos 内部 try-catch + Array.isArray）。
   const [todos, setTodos] = useState<Todo[]>(() => loadTodos(window.localStorage));
   const [filter, setFilter] = useState<TodoFilter>('all');
@@ -50,10 +50,10 @@ export default function TodoApp() {
     <main className="app">
       <header className="head">
         <div className="head-row">
-          <h1>Todo · V4.0</h1>
+          <h1>Todo · V4.0 RC</h1>
           <ThemeToggle />
         </div>
-        <p className="sub">UI = f(Props, State)　React 状态驱动版 · 第 12 周</p>
+        <p className="sub">UI = f(Props, State)　路由接入版 · 第 13 周</p>
       </header>
 
       <TodoForm onAdd={handleAdd} />
