@@ -10,6 +10,11 @@
 | Week 8 | 事件委托重构、删除分支缺陷诊断、操作分流与编辑演示 | [week8](./week8/) · [实验说明](./week8/README.md) |
 | Week 9 | TypeScript 严格类型重构、Vitest 单元测试与 AI 测试审查 | [week9](./week9/) · [实验说明](./week9/README.md) · [AI 审查](./week9/AI_REVIEW.md) |
 | Week 10 | 工程化收尾：build 接入 tsc、ESLint 三条规则、AI 改造审查 | [week10](./week10/) · [实验说明](./week10/README.md) · [AI 审查](./week10/AI_REVIEW.md) |
+| Week 11 | React 组件化重构：受控表单、列表与组件渲染测试 | [week11](./week11/) |
+| Week 12 | Context 主题切换与 useEffect 持久化 | [week12](./week12/) |
+| Week 13 | React Router 三路由（首页 / Todo / 404），保留 W12 状态逻辑 | [week13](./week13/) |
+| Week 14 | 自定义 Hook `useTodos`、归档页与组件渲染优化 | [week14](./week14/) |
+| Week 15 | REST API 接入、错误分类与竞态处理、性能测量与部署证据 | [week15](./week15/) |
 
 ## 目录结构
 
