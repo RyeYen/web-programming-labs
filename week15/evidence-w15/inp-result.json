@@ -1,0 +1,211 @@
+{
+  "url": "https://todo-v5-labs.app.workbuddy.host/todos?sharecode=P2JISVMLWI",
+  "entries": [
+    {
+      "name": "pointerover",
+      "startTime": 10289.599999999627,
+      "duration": 40,
+      "interactionId": 0
+    },
+    {
+      "name": "pointerenter",
+      "startTime": 10289.599999999627,
+      "duration": 40,
+      "interactionId": 0
+    },
+    {
+      "name": "pointerenter",
+      "startTime": 10289.599999999627,
+      "duration": 40,
+      "interactionId": 0
+    },
+    {
+      "name": "pointerenter",
+      "startTime": 10289.599999999627,
+      "duration": 40,
+      "interactionId": 0
+    },
+    {
+      "name": "pointerenter",
+      "startTime": 10289.599999999627,
+      "duration": 40,
+      "interactionId": 0
+    },
+    {
+      "name": "pointerenter",
+      "startTime": 10289.599999999627,
+      "duration": 40,
+      "interactionId": 0
+    },
+    {
+      "name": "pointerenter",
+      "startTime": 10289.599999999627,
+      "duration": 40,
+      "interactionId": 0
+    },
+    {
+      "name": "pointerenter",
+      "startTime": 10289.599999999627,
+      "duration": 40,
+      "interactionId": 0
+    },
+    {
+      "name": "pointerenter",
+      "startTime": 10289.599999999627,
+      "duration": 40,
+      "interactionId": 0
+    },
+    {
+      "name": "pointerenter",
+      "startTime": 10289.599999999627,
+      "duration": 40,
+      "interactionId": 0
+    },
+    {
+      "name": "mouseover",
+      "startTime": 10289.599999999627,
+      "duration": 40,
+      "interactionId": 0
+    },
+    {
+      "name": "pointerdown",
+      "startTime": 10290.599999999627,
+      "duration": 40,
+      "interactionId": 2643
+    },
+    {
+      "name": "mousedown",
+      "startTime": 10290.599999999627,
+      "duration": 40,
+      "interactionId": 0
+    },
+    {
+      "name": "pointerup",
+      "startTime": 10290.799999999814,
+      "duration": 32,
+      "interactionId": 2643
+    },
+    {
+      "name": "mouseup",
+      "startTime": 10290.799999999814,
+      "duration": 32,
+      "interactionId": 0
+    },
+    {
+      "name": "click",
+      "startTime": 10290.799999999814,
+      "duration": 32,
+      "interactionId": 2643
+    },
+    {
+      "name": "pointerout",
+      "startTime": 11049.19999999972,
+      "duration": 32,
+      "interactionId": 0
+    },
+    {
+      "name": "pointerleave",
+      "startTime": 11049.19999999972,
+      "duration": 32,
+      "interactionId": 0
+    },
+    {
+      "name": "pointerleave",
+      "startTime": 11049.19999999972,
+      "duration": 32,
+      "interactionId": 0
+    },
+    {
+      "name": "pointerover",
+      "startTime": 11049.19999999972,
+      "duration": 32,
+      "interactionId": 0
+    },
+    {
+      "name": "pointerenter",
+      "startTime": 11049.19999999972,
+      "duration": 32,
+      "interactionId": 0
+    },
+    {
+      "name": "pointerenter",
+      "startTime": 11049.19999999972,
+      "duration": 32,
+      "interactionId": 0
+    },
+    {
+      "name": "pointerenter",
+      "startTime": 11049.19999999972,
+      "duration": 32,
+      "interactionId": 0
+    },
+    {
+      "name": "mouseout",
+      "startTime": 11049.19999999972,
+      "duration": 32,
+      "interactionId": 0
+    },
+    {
+      "name": "mouseover",
+      "startTime": 11049.19999999972,
+      "duration": 32,
+      "interactionId": 0
+    },
+    {
+      "name": "pointerdown",
+      "startTime": 11049.299999999814,
+      "duration": 32,
+      "interactionId": 2657
+    },
+    {
+      "name": "mousedown",
+      "startTime": 11049.299999999814,
+      "duration": 32,
+      "interactionId": 0
+    },
+    {
+      "name": "pointerup",
+      "startTime": 11049.399999999907,
+      "duration": 32,
+      "interactionId": 2657
+    },
+    {
+      "name": "mouseup",
+      "startTime": 11049.399999999907,
+      "duration": 32,
+      "interactionId": 0
+    },
+    {
+      "name": "click",
+      "startTime": 11049.399999999907,
+      "duration": 32,
+      "interactionId": 2657
+    },
+    {
+      "name": "keydown",
+      "startTime": 11111.5,
+      "duration": 16,
+      "interactionId": 2664
+    },
+    {
+      "name": "keypress",
+      "startTime": 11111.5,
+      "duration": 16,
+      "interactionId": 2664
+    },
+    {
+      "name": "beforeinput",
+      "startTime": 11112.799999999814,
+      "duration": 16,
+      "interactionId": 0
+    }
+  ],
+  "interactionCount": 3,
+  "interactionDurations": [
+    40,
+    32,
+    16
+  ],
+  "inpMs": 40,
+  "note": "按 interactionId 归并后取最大 duration"
+}

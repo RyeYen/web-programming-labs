@@ -1,0 +1,22 @@
+{
+  "firstTexts": [
+    "阅读第 15 周 PPT：Fetch 与 Promise",
+    "对接 /api/todos 并处理四类错误",
+    "部署上线并完成 Lighthouse 实测"
+  ],
+  "stats": "共 3 项 · 未完成 2 项 · 已完成 1 项",
+  "refreshedTexts": [
+    "阅读第 15 周 PPT：Fetch 与 Promise",
+    "对接 /api/todos 并处理四类错误",
+    "部署上线并完成 Lighthouse 实测"
+  ],
+  "afterReloadTexts": [
+    "阅读第 15 周 PPT：Fetch 与 Promise",
+    "对接 /api/todos 并处理四类错误",
+    "部署上线并完成 Lighthouse 实测"
+  ],
+  "apiStatus": 200,
+  "apiOk": true,
+  "apiCount": 3,
+  "pageErrors": []
+}

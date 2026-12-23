@@ -1,0 +1,63 @@
+{
+  "apiList": {
+    "apiTexts": [
+      "阅读第 15 周 PPT：Fetch 与 Promise",
+      "对接 /api/todos 并处理四类错误",
+      "部署上线并完成 Lighthouse 实测"
+    ],
+    "localStorageRaw": "[{\"id\":999,\"text\":\"本地假数据（不应出现）\",\"completed\":false}]",
+    "statsText": "共 3 项 · 未完成 2 项 · 已完成 1 项",
+    "hasFakeLocal": false
+  },
+  "http500": {
+    "error500Text": "HTTP 错误：服务器返回 HTTP 500（Internal Server Error） 重试",
+    "recoveredTexts": [
+      "阅读第 15 周 PPT：Fetch 与 Promise",
+      "对接 /api/todos 并处理四类错误",
+      "部署上线并完成 Lighthouse 实测"
+    ]
+  },
+  "loading": {
+    "loadingText": "正在加载任务…"
+  },
+  "race": {
+    "raceMidUrl": "http://127.0.0.1:4174/todos?filter=done",
+    "raceMidTexts": [
+      "阅读第 15 周 PPT：Fetch 与 Promise"
+    ],
+    "raceFinalUrl": "http://127.0.0.1:4174/todos?filter=done",
+    "raceFinalTexts": [
+      "阅读第 15 周 PPT：Fetch 与 Promise"
+    ],
+    "raceActiveChip": "已完成",
+    "aborted": [
+      {
+        "url": "http://127.0.0.1:4174/api/todos?filter=active",
+        "error": "net::ERR_ABORTED"
+      }
+    ]
+  },
+  "dedup": {
+    "addText": "防重复提交验证",
+    "beforeCount": 3,
+    "afterCount": 4,
+    "matchedInApi": 1,
+    "matchedInDom": 1,
+    "buttonDisabled": false
+  },
+  "business": {
+    "businessErrorText": "业务错误：已存在同名任务",
+    "inputAfterBusinessError": "防重复提交验证"
+  },
+  "statsFail": {
+    "statsErrorText": "统计失败：HTTP 错误：服务器返回 HTTP 500（Internal Server Error）",
+    "listCount": 4,
+    "listTexts": [
+      "阅读第 15 周 PPT：Fetch 与 Promise",
+      "对接 /api/todos 并处理四类错误",
+      "部署上线并完成 Lighthouse 实测",
+      "防重复提交验证"
+    ]
+  },
+  "pageErrors": []
+}

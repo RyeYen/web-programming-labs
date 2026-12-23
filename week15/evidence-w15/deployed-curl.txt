@@ -1,0 +1,12 @@
+$ curl -sS -c /tmp/cj -b /tmp/cj "https://todo-v5-labs.app.workbuddy.host/?sharecode=P2JISVMLWI" -o /dev/null -w "%{http_code} %{content_type}\\n"
+200 text/html; charset=utf-8
+$ curl -sS -b /tmp/cj "https://todo-v5-labs.app.workbuddy.host/api/todos"
+[{"id":1,"text":"阅读第 15 周 PPT：Fetch 与 Promise","completed":true},{"id":2,"text":"对接 /api/todos 并处理四类错误","completed":false},{"id":3,"text":"部署上线并完成 Lighthouse 实测","completed":false}]
+$ curl -sS -b /tmp/cj "https://todo-v5-labs.app.workbuddy.host/api/stats"
+{"total":3,"active":2,"completed":1}
+$ curl -sS -b /tmp/cj -o /dev/null -w "%{http_code} %{content_type}\\n" "https://todo-v5-labs.app.workbuddy.host/todos"
+200 text/html; charset=utf-8
+$ curl -sS -b /tmp/cj -o /dev/null -w "%{http_code} %{content_type}\\n" "https://todo-v5-labs.app.workbuddy.host/assets/missing.js"
+404 text/plain; charset=utf-8
+$ curl -sS -b /tmp/cj -o /dev/null -w "%{http_code} %{content_type}\\n" "https://todo-v5-labs.app.workbuddy.host/api/missing"
+404 application/json; charset=utf-8
